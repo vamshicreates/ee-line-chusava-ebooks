@@ -307,3 +307,4 @@ h3.ch{margin-top:2.6rem}
  .bt,.top .bcopy{font-size:.72rem}
 }
 @media print{.top,.rail,.up,.toast,.cp,.finder{display:none!important}.prompt .ph{position:static}}
+body:has(.lhero){overflow-x:hidden}
